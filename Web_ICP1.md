@@ -1,6 +1,6 @@
 ## Web_Lesson1: Tools (GitHub and WebStorm)
 ### Name: Vandith Thotla
-### Student ID: 16293445
+### Class ID: 40
 
 #### Lesson Overview: 
 We are going to learn about the tools GitHub desktop and WebStorm IDE.
