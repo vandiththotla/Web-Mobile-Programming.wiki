@@ -27,12 +27,12 @@ NA
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/2.png)
 
-Creating a repository with name Web-Mobile-Programming
+   Creating a repository with name Web-Mobile-Programming
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/3.png)
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/4.png)
 
-Cloning to the Desktop
+   Cloning to the Desktop
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/5.png)
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/6.png)
@@ -61,11 +61,19 @@ Cloning to the Desktop
 
 8. Create a branch for your repo and make a pull request
 
+   Before creating a branch I have changed the HTML code
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/13.png)
+
+   Creating a branch vandith. This branch now has the previous error.
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/14.png)
 
+   Now, correcting the HTML code from the branch vandith 
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/15.png)
+
+   Comparing and Updating the Pull request
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/16.png)
 
@@ -73,7 +81,18 @@ Cloning to the Desktop
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/18.png)
 
+We can see that the changes have been made in the master branch as well.
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/19.png)
 
 9. Create an issue and describe your pull request 
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/20.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/21.png)
+
 10. Sync both local repositories with the source and documentation folders with the remote repository
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/22.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/23.png)
