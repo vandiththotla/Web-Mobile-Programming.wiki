@@ -31,6 +31,9 @@ Creating a repository with name Web-Mobile-Programming
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/3.png)
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/4.png)
+
+Cloning to the Desktop
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/5.png)
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/6.png)
 
