@@ -48,3 +48,32 @@ Cloning to the Desktop
 5. Write about your repository in README.MD file
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/9.png)
+
+6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/10.png)
+
+7. Fork any existing repository (Ex: https://github.com/angular/angular)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/11.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/12.png)
+
+8. Create a branch for your repo and make a pull request
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/13.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/14.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/15.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/16.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/17.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/18.png)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Documentation/19.png)
+
+9. Create an issue and describe your pull request 
+10. Sync both local repositories with the source and documentation folders with the remote repository
