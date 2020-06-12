@@ -36,13 +36,30 @@ https://umkc.box.com/s/o89ppb03nfigikgyul79oaa6bznx6s73
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/6.png)
 #### CSS Task
 1. Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/InClass/1.png)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/InClass/2.png)
+
 2. As shown in the ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
-![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/2.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/3.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/4.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/5.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/6.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/7.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/8.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/9.png)
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/10.png)
+
+3. As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
+* Each color grid should be 70 × 70
+* The cube should be center-aligned
+* No mandatory of colors (you can choose colors of your like)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Grid/1.png)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Grid/2.png)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Grid/3.png)
