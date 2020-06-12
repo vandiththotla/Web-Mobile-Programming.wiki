@@ -69,7 +69,7 @@ The following is the HTML frontend followed by the coding part, in which I have 
 * The cube should be center-aligned
 * No mandatory of colors (you can choose colors of your like)
 
-   The following is the HTML output for the 'cube-shaped color grid' and is been performed using <div>, <span> elements. Here I have used CSS elements to make the Color Grid size as 70 x 70 and to center-align the cube and also been colored to my palate.
+   The following is the HTML output for the 'cube-shaped color grid' and is been performed using div, span elements. Here I have used CSS elements to make the Color Grid size as 70 x 70 and to center-align the cube and also been colored to my palate.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Grid/1.png)
 
