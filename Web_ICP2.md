@@ -18,6 +18,8 @@ https://umkc.box.com/s/o89ppb03nfigikgyul79oaa6bznx6s73
 #### HTML Task
 
 1.Create an HTML document named "index.html".
+   Created an HTML file in Webstorm and named it as "index.html" as shown below 
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/4(1).jpg)
 2. The page should contain 
 * paragraphs
 * Headings
@@ -28,20 +30,24 @@ https://umkc.box.com/s/o89ppb03nfigikgyul79oaa6bznx6s73
 * images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
 * any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
+The following is the HTML frontend followed by the coding part, in which I have taken the topic as "Drawing Tutorials for Beginners" and performed the above-mentioned operations i.e., paragraphs, headings,ordered and unordered lists, div and span, clickable images and a relevant YouTube video(Controlled Autoplay within the webpage)   
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/1.png)
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/2.png)
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/3.png)
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/4.png)
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/5.png)
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/HTML/6.png)
+
 #### CSS Task
 1. Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
+   I have downloaded the given Source code and ran it and obtained the following results.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/InClass/1.png)
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/InClass/2.png)
 
-2. As shown in the ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+2. As shown in the Image-I, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+   
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/1.png)
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/2.png)
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-2/Documentation/Google_Homepage/3.png)
