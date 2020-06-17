@@ -15,7 +15,9 @@ Bootstrap, JavaScript
 https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 #### In Class Programming(ICP):
-1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors)
+**1.Rock-Paper-Scissors**
+
+(https://en.wikipedia.org/wiki/Rock–paper–scissors)
 
 Below is the frontend interface for the first question. The game of ROCK, PAPER, SCISSORS where if we click on a picture of either of the three, then the computer will randomly select, RESULTS are displayed.
 
@@ -41,7 +43,7 @@ HTML is used as the main front-end layout, CSS as the styling agent, whereas the
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-3/Documentation/RockPaperScissors/9.png)
 
 
-2. RWD Task
+**2. RWD Task**
 
 TODO:
 
