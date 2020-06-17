@@ -63,7 +63,7 @@ Below is the frontend interface for the second question. We are asked to build a
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-3/Documentation/RWD/3.png)
 
-Here is the coding part for the Responsive Web Page with a sidebar and at the bottom 3 images for the projects with their respective GitHub Links.
+Here is the coding part for the Responsive Web Page with a sidebar and at the bottom, I have added 3 images for my projects with their respective GitHub Links.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/ICP-3/Documentation/RWD/4.png)
 
