@@ -22,9 +22,19 @@ Look at the Image I and Image II for reference. When the user mouse hovers on th
 
 Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyy
 
+Below is the frontend interface for the first question. Here we are asked to create a hover image and display in a separate area, so I have added 3 images of my drawings and when we hover the mouse onto the drawing, the drawing is displayed in the specified area with a text of representing the person's name.
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/Hover/1.png?raw=true)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/Hover/2.png?raw=true)
+
+Coming to the coding part, it is divided into three
+
+1. JavaScript
+2. HTML file
+3. CSS file
+
+HTML is used as the main front-end layout, CSS as the styling agent, whereas the JavaScript to ensure the display while hovering.
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/Hover/3.JPG?raw=true)
 
@@ -33,3 +43,12 @@ Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyy
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/Hover/5.JPG?raw=true)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/Hover/6.JPG?raw=true)
+
+2. **GitHub User Finder:**
+Create an app which makes the calltotheGitHubAPI (https://api.github.com/) and displays the following user's account details when any user searched by username
+• Name of the user
+• The ID of the user
+• Profile picture
+• Link to the user's account
+Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
+
