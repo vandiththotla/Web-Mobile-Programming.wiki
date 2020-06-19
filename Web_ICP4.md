@@ -57,8 +57,24 @@ Create an app which makes the calltotheGitHubAPI (https://api.github.com/) and d
 
 Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.png?raw=true)
+Below is the frontend interface for the second question. Here we are asked to create a page to find the GitHub users. In this, we need to enter a GitHub username and can acquire their respective basic GitHub details such as name, ID, GitHub URL, number of repositories, followers and following count. 
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.png?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.png?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/2.png?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/3.png?raw=true)
+
+Below is the code for the GitHub User Finder program, where using GitHub API we extracted the data of the users. 
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/4.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/5.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/6.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/7.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/8.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/9.JPG?raw=true)
