@@ -46,9 +46,19 @@ HTML is used as the main front-end layout, CSS as the styling agent, whereas the
 
 2. **GitHub User Finder:**
 Create an app which makes the calltotheGitHubAPI (https://api.github.com/) and displays the following user's account details when any user searched by username
+
 • Name of the user
+
 • The ID of the user
+
 • Profile picture
+
 • Link to the user's account
+
 Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.png?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.png?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.png?raw=true)
