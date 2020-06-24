@@ -35,7 +35,7 @@ In the To-Do application, when a user enters a task, it is then displayed in the
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-5/Documentation/2.JPG?raw=true)
 
-**2.Countdown Timer:**
+**2. Countdown Timer:**
 Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Countdown Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event.
 
 In the Countdown Timer (for a user-entered event), here a user selects a particular date and time from the calendar displayed on click and then the timer starts for the specified event.
