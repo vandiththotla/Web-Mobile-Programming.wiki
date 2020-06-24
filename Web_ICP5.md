@@ -22,7 +22,7 @@ Note: Install Node.js and Angular CLI before the class/executing the source code
 
 #### In Class Programming (ICP):
 
-There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page. The below images are only for reference.
+(There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page. The below images are only for reference.)
 
 The Overall front-end design of the ICP-5 is as follows where I've combined a ToDo list with a Countdown Timer for a User-Entered Event. 
 
@@ -36,7 +36,7 @@ In the To-Do application, when a user enters a task, it is then displayed in the
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-5/Documentation/2.JPG?raw=true)
 
-**2.Countdown Timer: **
+**2.Countdown Timer:**
 
 Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Countdown Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event.
 
