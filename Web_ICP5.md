@@ -54,7 +54,12 @@ Below is the HTML file where I have given 2 separate forms for timer and to-do i
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-5/Documentation/5.JPG?raw=true)
 
-Here is the TypeScript file where functions have been declared for each operation such as saveTodo (to save the name given in the input as task of To-Do), saveTimer (to display the timer for the selected event), getCountDown (calculations made here for the timer), removeTodo (to delete a To-do task) and toggleTodoComplete (toggles the status to completed).
+Here is the TypeScript file where functions have been declared for each operation such as 
+* saveTodo (to save the name given in the input as task of To-Do), 
+* saveTimer (to display the timer for the selected event), 
+* getCountDown (calculations made here for the timer), 
+* removeTodo (to delete a To-do task) and 
+* toggleTodoComplete (toggles the status to completed).
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-5/Documentation/6.JPG?raw=true)
 
