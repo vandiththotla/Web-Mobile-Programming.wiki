@@ -59,11 +59,11 @@ Note: There is no limit on details and creativity. You can add as many details a
 
 Below is the frontend interface for the second question. Here we are asked to create a page to find the GitHub users. In this, we need to enter a GitHub username and can acquire their respective basic GitHub details such as name, ID, GitHub URL, number of repositories, followers and following count. 
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.png?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/1.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/2.png?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/2.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/3.png?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/3.JPG?raw=true)
 
 Below is the code for the GitHub User Finder program, where using GitHub API we extracted the data of the users. 
 
