@@ -65,7 +65,7 @@ Below is the frontend interface for the second question. Here we are asked to cr
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/3.JPG?raw=true)
 
-Below is the code for the GitHub User Finder program, where using GitHub API we extracted the data of the users. 
+Below is the code for the GitHub User Finder program, where using the GitHub API extracted the data of the users. 
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-4/Documentation/GitHub%20Finder/4.JPG?raw=true)
 
