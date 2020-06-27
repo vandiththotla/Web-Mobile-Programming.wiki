@@ -15,7 +15,6 @@ In this lesson, we are going to discuss routers, services, HTTP and RESTfulAPIsi
 Angular(routers, services, HTTP and RESTfulAPIs)
 
 #### Source Code:
-
 https://umkc.box.com/s/cmh40z248ddutkfedrhtpsvefxn9tt33
 
 #### In Class Programming (ICP):
@@ -24,5 +23,17 @@ https://umkc.box.com/s/cmh40z248ddutkfedrhtpsvefxn9tt33
 
 2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API)
 
-If possible, combine both the APIs in a single application. 
-(Given starter code has both together. Change the UI if you are going to use this code)
+If possible, combine both the APIs in a single application. (Given starter code has both together. Change the UI if you are going to use this code)
+
+Note: You must use the Angular (not the AngularJS)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+
