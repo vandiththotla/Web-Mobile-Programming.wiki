@@ -51,7 +51,11 @@ The TypeScript file consists of the Get HTTP commands which are used to acquire 
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/8.JPG?raw=true)
 
+The CSS file here has all my required styles
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/9.JPG?raw=true)
+
+Below are my API keys which I got from EDAMAM and FOURSQUARE APIs
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/10.JPG?raw=true)
 
