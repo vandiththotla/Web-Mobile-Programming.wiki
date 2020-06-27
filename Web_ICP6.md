@@ -43,6 +43,8 @@ Below is the HTML file for the program where 2 input tags given to enter the det
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/5.JPG?raw=true)
 
+The TypeScript file consists of the Get HTTP commands which are used to acquire our necessary information by API urls.
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/6.JPG?raw=true)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/7.JPG?raw=true)
