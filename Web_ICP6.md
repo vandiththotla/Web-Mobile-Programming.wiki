@@ -27,9 +27,15 @@ If possible, combine both the APIs in a single application. (Given starter code 
 
 Note: You must use the Angular (not the AngularJS)
 
+Below is the output/ frontend design for this ICP which is for Food Lovers who want to search for recipes or want to visit a nearby restaurant based on their favorite food. In this ICP, the user to satisfy his/her cravings can search their favorite food with a location and the result will be recipes list and also nearby restaurants list.
+ 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/2.JPG?raw=true)
+
+As mentioned in the Lesson Plan, I have combined both the questions into a single application. The source code is already given and I have written logics to acquire the information from APIs (EDAMAM and FOURSQUARE) and also designed my HTML file accordingly. 
+
+Below is the HTML file for the program where 2 input tags given to enter the details (Food name and Location) and 2 div tags for recipe and restaurant lists. 
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/3.JPG?raw=true)
 
