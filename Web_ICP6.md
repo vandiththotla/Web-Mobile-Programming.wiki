@@ -29,11 +29,22 @@ Note: You must use the Angular (not the AngularJS)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/2.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/3.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/4.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/1.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/5.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/6.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/7.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/8.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/9.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/ICP-6/Documentation/10.JPG?raw=true)
+
 
