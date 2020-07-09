@@ -44,17 +44,32 @@ If the flag isn't toggled then an appropriate text message is displayed else it 
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/2.JPG)
 
+In this java class (WelcomePage.java) which is much similar to the first one has a logout button referred from the XML file and redirects to the login screen when clicked.
+
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/3.JPG)
+
+In the AndroidManifest XML file below we need to mention all the activities which are functioning including the MainActivity (I have added the welcomepage activity in here). And also made changes to the logo and label.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/4.JPG)
 
+**Output:**
+
+I have created a virtual device (Pixel) as I don't have a physical android device.
+The apk file is been added to the virtual device as shown below after the application is build and run successfully.
+
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/5.JPG)
+
+Below is the login screen with all the required specifications.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/6.JPG)
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/7.JPG)
 
+Here is the welcome page and is displayed when user enters the valid credentials.
+
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/8.JPG)
+
+When the logout button above ( in the welcome page) is clicked, it is then redirected to the login page.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/9.JPG)
 
