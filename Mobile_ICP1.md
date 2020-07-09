@@ -54,7 +54,7 @@ In the AndroidManifest XML file below we need to mention all the activities whic
 
 **Output:**
 
-I have created a virtual device (Pixel) as I don't have a physical android device.
+I have created a virtual device (Pixel 3 Mobile) as I don't have a physical android device.
 The apk file is been added to the virtual device as shown below after the application is build and run successfully.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/5.JPG)
