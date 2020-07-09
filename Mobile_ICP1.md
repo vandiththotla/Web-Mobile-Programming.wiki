@@ -77,7 +77,7 @@ Whenever the user enters invalid credentials then a text message is appeared ind
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/10.JPG)
 
-Here are the XML files for this application where the UI has been designed, also made this application into a constraint layout. A background image can also be added from the local.
+Here are the XML files for this application where the UI has been designed, also made this application into a constraint layout. A background image is also be added from the local.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/11.JPG)
 
