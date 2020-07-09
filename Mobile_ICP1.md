@@ -31,3 +31,35 @@ d. Create the 'LOGOUT' button in welcome screen
 
 e. When clicked on 'LOGOUT' button, the screen should navigate to login screen
 
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/1.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/2.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/3.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/4.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/5.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/6.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/7.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/8.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/9.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/10.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/11.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/12.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/13.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/14.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/15.JPG)
+
+![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/16.JPG)
