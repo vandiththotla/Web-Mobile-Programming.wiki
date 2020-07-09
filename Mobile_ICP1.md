@@ -48,7 +48,7 @@ In this java class (WelcomePage.java) which is much similar to the first one has
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/3.JPG)
 
-In the AndroidManifest XML file below we need to mention all the activities which are functioning including the MainActivity (I have added the welcomepage activity in here). And also made changes to the logo and label.
+In the AndroidManifest XML file below we need to mention all the activities which are functioning including the MainActivity (I have added the welcomepage activity in here). The INTERNET permissions here ensures for a social login to the application. And also made changes to the logo and label.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/4.JPG)
 
@@ -73,7 +73,11 @@ When the logout button above ( in the welcome page) is clicked, it is then redir
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/9.JPG)
 
+Whenever the user enters invalid credentials then a text message is appeared indicating an incorrect username or password.
+
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/10.JPG)
+
+Here are the XML files for this application where the UI has been designed, also made this application into a constraint layout. A background image can also be added from the local.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/11.JPG)
 
