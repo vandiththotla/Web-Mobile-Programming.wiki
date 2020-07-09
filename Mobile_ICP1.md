@@ -31,6 +31,14 @@ d. Create the 'LOGOUT' button in welcome screen
 
 e. When clicked on 'LOGOUT' button, the screen should navigate to login screen
 
+**(The basic starter code has already given in the class)**
+
+A Android Application for a simple login page, using Android Studio as the platform where the user needs to enter a valid username and password in order to get redirected to the welcome screen. 
+
+First I have downloaded the source code and implemented the functionalities for both screens i.e., for the login screen and the welcome screen by using 2 java classes.
+
+The 2 java classes are mentioned below, in the first class (MainActivity.java), I have initialized few variables including a flag and the variables are assigned with the values from the id's in the XML file. Then the 'if' loops indicate that if the username and password entered by the user and fetched through the XML file matches with the given values then I'm toggling the flag.
+If the flag isn't toggled then an appropriate text message is displayed else it redirects to the Welcome Page.
 
 ![](https://raw.githubusercontent.com/thotla-vandith/Web-Mobile-Programming/master/Mobile%20ICP-1/Documentation/1.JPG)
 
