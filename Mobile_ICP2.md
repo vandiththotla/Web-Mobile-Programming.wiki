@@ -37,8 +37,6 @@ f. When clicked on 'ORDER' button, an option to send an email with the summary o
 An Android Application to order a pizza, using Android Studio as the platform.
 First I have downloaded the source code and implemented the functionalities for 3 screens i this application i.e., for the home screen, the main ordering menu and the summary page by using 3 java classes and XML files each.
 
-The 2 java classes are mentioned below, in the first class (MainActivity.java), I have initialized few variables including a flag and the variables are assigned with the values from the id's in the XML file. Then the 'if' loops indicate that if the username and password entered by the user and fetched through the XML file matches with the given values then I'm toggling the flag. If the flag isn't toggled then an appropriate text message is displayed else it redirects to the Welcome Page.
-
 Below are the output screens for the pizza ordering application.
 
 We can see the installed application with a customized icon and label.
@@ -71,13 +69,19 @@ The Contact button in the ordering menu will copy the phone number to the clipbo
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/09.JPG?raw=true)
 
+I have added a popup message when the customer name is empty or selects less than 1 pizza or selects more than 15 pizzas.
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/10.png?raw=true)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/11.png?raw=true)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/12.png?raw=true)
 
+The manifest file consists of the label and icon and all the activities are mentioned as well.
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/13.JPG?raw=true)
+
+The 3 java classes are mentioned below, in the first class (StartingPage.java), it just consists of a function which takes you to the ordering menu (which is called when the button is clicked). The second class (OrderingMenuPage.java) has all the functionalities from the base price to the spinner class functions. In the third class(SummaryPage.java), the summaryTxt is appended and has a function which takes back to the ordering menu.
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/14.JPG?raw=true)
 
@@ -100,6 +104,8 @@ The Contact button in the ordering menu will copy the phone number to the clipbo
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/23.JPG?raw=true)
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/24.JPG?raw=true)
+
+These 3 XML files corresponding to the 3 screens with a relative layout has all the elements required.
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-2/Documentation/25.JPG?raw=true)
 
