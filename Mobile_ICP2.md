@@ -6,7 +6,7 @@
 In this lesson, we are going to discuss some basics of Android by working on layouts, views, and intents thereby getting familiarized with the management system. Some elements of Java language are also revisited through ICP.
 
 #### Use Case Description: 
-My Coffee: Coffee ordering app
+**My Coffee:** Coffee ordering app
 
 #### Programming elements:
 Basics of Android (Layouts, Views and Intents)
@@ -15,7 +15,7 @@ Basics of Android (Layouts, Views and Intents)
 https://umkc.box.com/s/ozrztfw97yhvtf549cdlihjsjbhj3n2a
 
 #### In Class Programming(ICP):
-**My Pizza: **
+**My Pizza:**
 Pizza ordering app
 
 1. Understand the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements. 
@@ -32,5 +32,5 @@ e. When clicked on 'GO TO ORDER' button, the screen should navigate back to the 
 
 f. When clicked on 'ORDER' button, an option to send an email with the summary of the order should be displayed as follows
 
-Note: Use Image, Button, Spinner, Checkbox, Radio Views, and Relative/Linear Layouts for completing the task. And include an appropriate icon for the app
+**Note:** Use Image, Button, Spinner, Checkbox, Radio Views, and Relative/Linear Layouts for completing the task. And include an appropriate icon for the app
 
