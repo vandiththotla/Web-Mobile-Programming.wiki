@@ -6,8 +6,7 @@
 In this lesson, we are going to discuss some basics of Android by working on layouts, views, and intents thereby getting familiarized with the management system. Some elements of Java language are also revisited through ICP.
 
 #### Use Case Description: 
-**My Coffee:**
-Coffee ordering app
+My Coffee: Coffee ordering app
 
 #### Programming elements:
 Basics of Android (Layouts, Views and Intents)
