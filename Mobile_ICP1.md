@@ -33,7 +33,7 @@ e. When clicked on 'LOGOUT' button, the screen should navigate to login screen
 
 **(The basic starter code has already given in the class)**
 
-A Android Application for a simple login page, using Android Studio as the platform where the user needs to enter a valid username and password in order to get redirected to the welcome screen. 
+An Android Application for a simple login page, using Android Studio as the platform where the user needs to enter a valid username and password in order to get redirected to the welcome screen. 
 
 First I have downloaded the source code and implemented the functionalities for both screens i.e., for the login screen and the welcome screen by using 2 java classes.
 
