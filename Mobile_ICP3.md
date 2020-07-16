@@ -34,7 +34,7 @@ Below are the output screens for the Earthquake Info Application where all the r
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-3/Documentation/003.JPG?raw=true)
 
-**To-Do 1:** Making a GET request by creating a URL from the requestUrl string and 
+**To-Do 1:** Making a GET request by creating a URL from the requestUrl string.
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-3/Documentation/005.JPG?raw=true)
 
@@ -42,11 +42,16 @@ Below are the output screens for the Earthquake Info Application where all the r
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-3/Documentation/006.JPG?raw=true)
 
-**To-Do 3:** Now Converting the obtained String into a Json Object by parsing the jsonResponse string into JSONObject to extract the values of "mag","place","time","url"for every earth quake and create corresponding Earthquake objects with them Add each earthquake object to the list(earthquakes) and return it.
+**To-Do 3:** Now Converting the obtained String into a Json Object by parsing the jsonResponse string into JSONObject, to extract the values of "mag" (magnitude), "place"(location), "time", "url" for every earthquake.
+Correspondingly creating the Earthquake objects and adding each object of the earthquake to the list(i.e., earthquakes) and finally returning them.
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-3/Documentation/007.JPG?raw=true)
 
+**To-Do 4:** To view the earthquake URI by creating a new intent (Action View) and then sending the intent to launch a new activity.
+
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-3/Documentation/008.JPG?raw=true)
+
+**To-Do 5:** Finally adding the internet permissions in AndroidManifest.xml file.
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-3/Documentation/004.JPG?raw=true)
 
