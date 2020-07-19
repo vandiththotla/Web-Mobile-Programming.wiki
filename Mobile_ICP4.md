@@ -115,27 +115,21 @@ Here is the Java file for Storage (NotesActivity), where the method saveInfo use
 
 Below are all the XML files for this ICP i.e., activity_main, activity_gmaps, activity_cam, activity_audiorec, and activity_notes. All the XML files are in Relative layout.
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/28.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/29.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/30.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/31.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/32.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/33.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/34.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/35.JPG?raw=true)
 
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
-
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
-
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
-
-![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/27.JPG?raw=true)
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-4/Documentation/36.JPG?raw=true)
 
