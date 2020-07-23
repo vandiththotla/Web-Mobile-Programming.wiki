@@ -24,9 +24,15 @@ https://umkc.box.com/s/v8urrj1lzmbo4vm4ldxhf3ilkkqdegel
 * deleting employee or employer details
 * Updating employee details
 
+SQLite is a database management system, this ICP's about the basic usage of this database feature. The basic source code was given and functionalities such as Delete and Update need to be implemented. This program has 2 sides, one for Employer, another for Employee. The Employer's details contain Company name, Company description, and Founded Date, whereas the Employee details contain their name, DOB, Job Role, and joining date. 
+
+Coming to the output screens, Here's the installed application along with the Main screen consisting of 2 buttons for Employer and Employee which redirects to their respective edit/view page
+
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/01.JPG?raw=true" width="25%">
 
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/02.JPG?raw=true" width="25%">
+
+In the Employer (company) details, I have added these new functionalities (Update and Delete)
 
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/03.JPG?raw=true" width="25%">
 
@@ -34,13 +40,19 @@ https://umkc.box.com/s/v8urrj1lzmbo4vm4ldxhf3ilkkqdegel
 
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/05.JPG?raw=true" width="25%">
 
+In the Employee Details as well these new functionalities are added.
+
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/06.JPG?raw=true" width="25%">
 
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/07.JPG?raw=true" width="25%">
 
+User needs to Save the details and can also update them, the search button when clicked displays the details below
+
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/08.JPG?raw=true" width="25%">
 
 <img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/09.JPG?raw=true" width="25%">
+
+These are the Java Classes (EmployerActivity, EmployeeActivity) with the added functionalities(update and delete).
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/24.JPG?raw=true)
 
