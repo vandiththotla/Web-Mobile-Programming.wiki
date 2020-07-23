@@ -1,1 +1,97 @@
-Mobile_Lesson5: Working with SQLite and Firebase
+
+## Mobile Lesson5: Working with SQLite and Firebase
+### Name: Vandith Thotla
+### Class ID: 40
+
+#### Lesson Overview: 
+In this lesson, we are going to discuss SQLite and Firebase databases.
+
+#### Use Case Description: 
+1. Employee/Employer with SQLite
+2. Signup/Signing with Firebase
+
+#### Programming elements:
+SQLite, Firebase and CRUD operations in both databases
+
+#### Source Code:
+https://umkc.box.com/s/v8urrj1lzmbo4vm4ldxhf3ilkkqdegel
+
+#### In Class Programming(ICP):
+**SQLite:**
+
+1. Open the use case SQLite provided in the source code and understand how the control flows from source code to UI
+2. Add the following functionality to the app:
+* deleting employee or employer details
+* Updating employee details
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/01.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/02.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/03.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/04.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/05.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/06.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/07.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/08.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/09.JPG?raw=true" width="25%">
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/24.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/25.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/26.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/27.JPG?raw=true)
+
+
+**Firebase:**
+
+1. Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
+2. Add ANY ONE OF THE following functionalities to the app:
+
+* Log out 
+* Delete feature
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/10.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/11.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/12.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/13.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/14.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/15.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/16.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/17.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/18.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/19.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/20.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/21.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/22.JPG?raw=true" width="25%">
+
+<img src="https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/23.JPG?raw=true" width="25%">
+
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/28.JPG?raw=true)
+
+![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-5/Documentation/29.JPG?raw=true)
+
+
+
+**OPTIONAL Work:** As the app has google-services.json from another user having an unpaid account, try to create one for yourself and update it with your console copy. Remember that for firebase package name at console UI and in your android project need to be the same and hence require extra effort.
