@@ -130,7 +130,7 @@ The main java file with all the functionalities, from initializing the variables
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-6/Documentation/20.JPG?raw=true)
 
-Below, is the XML file for this application.
+Below, is the XML file for this application with a Microphone button and a scrollview for the text to display
 
 ![](https://github.com/thotla-vandith/Web-Mobile-Programming/blob/master/Mobile%20ICP-6/Documentation/21.JPG?raw=true)
 
